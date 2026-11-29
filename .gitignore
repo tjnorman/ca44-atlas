@@ -8,3 +8,4 @@ _site/
 .DS_Store
 docs/media/README.preview.md
 node_modules
+.wrangler/

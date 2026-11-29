@@ -57,9 +57,9 @@ every logged request.
 
 ## How the site is served
 
-Cloudflare Pages builds the site from the `main` branch with `bash scripts/build-site.sh` (output
-folder `_site`), so each data refresh that changes a file publishes itself. No deploy secret is stored
-in this repository.
+Cloudflare builds the site from the `main` branch using `wrangler.jsonc`: it runs
+`bash scripts/build-site.sh` and serves the `_site` folder as static files at ca-44.com. Each data
+refresh that changes a file publishes itself. No deploy secret is stored in this repository.
 
 ## Not yet built
 

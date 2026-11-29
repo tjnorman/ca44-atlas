@@ -10,6 +10,9 @@
   entry has its outlet, date, headline, and link, and the list is due for review by Dec. 31, 2026.
 - New check `projects-news-apart`: every news entry is complete, and no fact cites a news link.
 
+- Nov. 29, 2026: `wrangler.jsonc` added so Cloudflare builds the site from `main` and serves it at ca-44.com and
+  www.ca-44.com.
+
 ## 0.4.0 — Nov. 27, 2026 (public launch)
 
 - The repository is public and the atlas is served at https://ca-44.com through Cloudflare Pages;

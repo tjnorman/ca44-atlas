@@ -1,0 +1,12 @@
+// Cloudflare builds and serves the site from this file on every commit to main.
+// The build step assembles _site/ (site/ plus data/ca-44/); Cloudflare serves it as static files.
+{
+  "name": "ca44-atlas",
+  "compatibility_date": "2026-11-01",
+  "build": { "command": "bash scripts/build-site.sh" },
+  "assets": { "directory": "./_site", "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "ca-44.com", "custom_domain": true },
+    { "pattern": "www.ca-44.com", "custom_domain": true }
+  ]
+}

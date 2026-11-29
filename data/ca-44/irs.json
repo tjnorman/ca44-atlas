@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T23:23:13+00:00",
+ "generated_at": "2026-11-29T06:37:09+00:00",
  "sources": [
   {
    "id": "irs-soi-cd",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://www.irs.gov/pub/irs-soi/23incd.csv",
    "vintage": "Tax year 2023",
-   "accessed": "2026-11-26",
+   "accessed": "2026-11-29",
    "notes": "Totals from individual income tax returns (Form 1040) filed during the following calendar year. The IRS assigns returns to districts by the ZIP code on the return. Amounts are published in thousands of dollars. This is not all federal tax: employer payroll taxes, corporate, excise, and estate taxes are not published by congressional district.",
-   "apa": "Internal Revenue Service, Statistics of Income Division. (2026). Individual income tax returns: Congressional district data, tax year 2023 [Data set]. Retrieved November 26, 2026, from https://www.irs.gov/statistics/soi-tax-stats-data-by-congressional-district-2023"
+   "apa": "Internal Revenue Service, Statistics of Income Division. (2026). Individual income tax returns: Congressional district data, tax year 2023 [Data set]. Retrieved November 29, 2026, from https://www.irs.gov/statistics/soi-tax-stats-data-by-congressional-district-2023"
   }
  ],
  "district": "ca-44",
@@ -91,6 +91,6 @@
    "Estate and gift taxes",
    "Customs duties"
   ],
-  "as_of": "2026-11-26"
+  "as_of": "2026-11-29"
  }
 }

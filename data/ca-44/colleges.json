@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T23:25:48+00:00",
+ "generated_at": "2026-11-29T06:39:17+00:00",
  "sources": [
   {
    "id": "nces-ipeds-hd",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
    "vintage": "HD2024",
-   "accessed": "2026-11-26",
+   "accessed": "2026-11-29",
    "notes": "The directory of institutions that take part in federal student aid programs. An institution appears once, at its main address; branch campuses that do not report separately are not listed.",
-   "apa": "National Center for Education Statistics. (2025). Integrated Postsecondary Education Data System (IPEDS): Institutional Characteristics directory file, HD2024 [Data set]. Retrieved November 26, 2026, from https://nces.ed.gov/ipeds/use-the-data"
+   "apa": "National Center for Education Statistics. (2025). Integrated Postsecondary Education Data System (IPEDS): Institutional Characteristics directory file, HD2024 [Data set]. Retrieved November 29, 2026, from https://nces.ed.gov/ipeds/use-the-data"
   }
  ],
  "district": "ca-44",

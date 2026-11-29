@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T07:31:30+00:00",
+ "generated_at": "2026-11-29T06:39:20+00:00",
  "summary": {
   "total": 37,
   "pass": 37,
@@ -7,133 +7,14 @@
  },
  "checks": [
   {
-   "id": "cameras-inside",
-   "title": "Caltrans cameras placed inside the district are mostly in service",
+   "id": "bef-files-cd120",
+   "title": "Two Census block files give the same blocks for the new lines",
    "status": "pass",
    "sources": [
-    "caltrans-cctv"
-   ],
-   "values": {
-    "inside": 60,
-    "in_service": 58
-   },
-   "detail": "60 of 591 District 7 cameras fall inside either plan; 58 are in service. Caltrans's file labels 2 of them with another county (I-405 : (340) Main St: Alameda; I-710 : (274) S/O Rte 105: Alameda), but their coordinates fall inside the district, so the labels appear to be errors in the file."
-  },
-  {
-   "id": "laus-current",
-   "title": "Every published city has unemployment data through the same month, and gaps are explained",
-   "status": "pass",
-   "sources": [
-    "bls-laus"
-   ],
-   "values": {
-    "latest": "2026-09"
-   },
-   "detail": "9 cities run through 2026-09. County, state, or national series run to 2026-10; the page compares all areas in 2026-09. BLS does not publish monthly series for Florence-Graham (cities and places under its threshold or census-designated places it does not cover). Months with no estimate in any series: 2025-10. 2025-10: BLS states that October 2025 data collection for the Current Population Survey, the primary input to these estimates, did not occur because of the 2025 lapse in federal appropriations (https://www.bls.gov/lau/launews1.htm)."
-  },
-  {
-   "id": "places-cover-cd119",
-   "title": "Cities and places add up to the whole 2021 lines",
-   "status": "pass",
-   "sources": [
-    "census-pl"
+    "census-bef-120"
    ],
    "values": {},
-   "detail": "10 places and unincorporated remainder sum to 757,951; district 757,951; blocks without a population record: 0."
-  },
-  {
-   "id": "equal-pop-cd119",
-   "title": "The 2021 lines holds about one equal share of the state's people",
-   "status": "pass",
-   "sources": [
-    "census-pl"
-   ],
-   "values": {
-    "pop": 757951,
-    "ideal": 760350.4423076923,
-    "deviation": -0.003155705809034348
-   },
-   "detail": "757,951 people against an equal share of 760,350 (California's 39,538,223 divided by 52): -0.32%. Tolerance 1%; states may balance districts on adjusted counts, so a small gap is expected."
-  },
-  {
-   "id": "pop-recorded-cd119",
-   "title": "2020 population for the 2021 lines matches the recorded figure",
-   "status": "pass",
-   "sources": [
-    "census-pl"
-   ],
-   "values": {
-    "blocks": 757951,
-    "recorded": 757951
-   },
-   "detail": "Blocks: 757,951; recorded 757,951 (computed from the Census block files on Nov. 26, 2026, before the pipeline existed)."
-  },
-  {
-   "id": "land-area-cd119",
-   "title": "Block land area matches the Census Gazetteer for the 2021 lines",
-   "status": "pass",
-   "sources": [
-    "census-bef-119",
-    "census-tiger-blocks",
-    "census-gaz"
-   ],
-   "values": {
-    "blocks": 91.16466521901086,
-    "gazetteer": 91.137
-   },
-   "detail": "Blocks: 91.16 sq mi of land; Gazetteer: 91.14 sq mi (tolerance 0.5%; the Gazetteer uses a newer boundary vintage)."
-  },
-  {
-   "id": "pop-2020-cd119",
-   "title": "Block counts reproduce the Census Bureau's own 2020 population for the 2021 lines",
-   "status": "pass",
-   "sources": [
-    "census-bef-119",
-    "census-pl",
-    "census-cd119"
-   ],
-   "values": {
-    "blocks": 757951,
-    "tabulation": 757951
-   },
-   "detail": "Sum of 6,816 blocks: 757,951; Census 2020/dec/cd119 tabulation: 757,951."
-  },
-  {
-   "id": "places-cover-cd120",
-   "title": "Cities and places add up to the whole new lines",
-   "status": "pass",
-   "sources": [
-    "census-pl"
-   ],
-   "values": {},
-   "detail": "12 places and unincorporated remainder sum to 757,709; district 757,709; blocks without a population record: 0."
-  },
-  {
-   "id": "equal-pop-cd120",
-   "title": "The new lines holds about one equal share of the state's people",
-   "status": "pass",
-   "sources": [
-    "census-pl"
-   ],
-   "values": {
-    "pop": 757709,
-    "ideal": 760350.4423076923,
-    "deviation": -0.003473980102747576
-   },
-   "detail": "757,709 people against an equal share of 760,350 (California's 39,538,223 divided by 52): -0.35%. Tolerance 1%; states may balance districts on adjusted counts, so a small gap is expected."
-  },
-  {
-   "id": "pop-recorded-cd120",
-   "title": "2020 population for the new lines matches the recorded figure",
-   "status": "pass",
-   "sources": [
-    "census-pl"
-   ],
-   "values": {
-    "blocks": 757709,
-    "recorded": 757709
-   },
-   "detail": "Blocks: 757,709; recorded 757,709 (computed from the Census block files on Nov. 26, 2026, before the pipeline existed)."
+   "detail": "CD120_06.txt and NationalCD120.txt each assign 6,672 and 6,672 blocks to district 44; the lists are identical."
   },
   {
    "id": "bef-state-cd120",
@@ -152,14 +33,108 @@
    "detail": "Statewide Database, University of California, Berkeley assigns 6,672 blocks to district 44; the Census file assigns 6,672; the lists are identical. The state file lists 519,723 blocks statewide and the Census file 519,723."
   },
   {
-   "id": "bef-files-cd120",
-   "title": "Two Census block files give the same blocks for the new lines",
+   "id": "pop-recorded-cd120",
+   "title": "2020 population for the new lines matches the recorded figure",
    "status": "pass",
    "sources": [
-    "census-bef-120"
+    "census-pl"
+   ],
+   "values": {
+    "blocks": 757709,
+    "recorded": 757709
+   },
+   "detail": "Blocks: 757,709; recorded 757,709 (computed from the Census block files on Nov. 26, 2026, before the pipeline existed)."
+  },
+  {
+   "id": "equal-pop-cd120",
+   "title": "The new lines holds about one equal share of the state's people",
+   "status": "pass",
+   "sources": [
+    "census-pl"
+   ],
+   "values": {
+    "pop": 757709,
+    "ideal": 760350.4423076923,
+    "deviation": -0.003473980102747576
+   },
+   "detail": "757,709 people against an equal share of 760,350 (California's 39,538,223 divided by 52): -0.35%. Tolerance 1%; states may balance districts on adjusted counts, so a small gap is expected."
+  },
+  {
+   "id": "places-cover-cd120",
+   "title": "Cities and places add up to the whole new lines",
+   "status": "pass",
+   "sources": [
+    "census-pl"
    ],
    "values": {},
-   "detail": "CD120_06.txt and NationalCD120.txt each assign 6,672 and 6,672 blocks to district 44; the lists are identical."
+   "detail": "12 places and unincorporated remainder sum to 757,709; district 757,709; blocks without a population record: 0."
+  },
+  {
+   "id": "pop-2020-cd119",
+   "title": "Block counts reproduce the Census Bureau's own 2020 population for the 2021 lines",
+   "status": "pass",
+   "sources": [
+    "census-bef-119",
+    "census-pl",
+    "census-cd119"
+   ],
+   "values": {
+    "blocks": 757951,
+    "tabulation": 757951
+   },
+   "detail": "Sum of 6,816 blocks: 757,951; Census 2020/dec/cd119 tabulation: 757,951."
+  },
+  {
+   "id": "land-area-cd119",
+   "title": "Block land area matches the Census Gazetteer for the 2021 lines",
+   "status": "pass",
+   "sources": [
+    "census-bef-119",
+    "census-tiger-blocks",
+    "census-gaz"
+   ],
+   "values": {
+    "blocks": 91.16466521901086,
+    "gazetteer": 91.137
+   },
+   "detail": "Blocks: 91.16 sq mi of land; Gazetteer: 91.14 sq mi (tolerance 0.5%; the Gazetteer uses a newer boundary vintage)."
+  },
+  {
+   "id": "pop-recorded-cd119",
+   "title": "2020 population for the 2021 lines matches the recorded figure",
+   "status": "pass",
+   "sources": [
+    "census-pl"
+   ],
+   "values": {
+    "blocks": 757951,
+    "recorded": 757951
+   },
+   "detail": "Blocks: 757,951; recorded 757,951 (computed from the Census block files on Nov. 26, 2026, before the pipeline existed)."
+  },
+  {
+   "id": "equal-pop-cd119",
+   "title": "The 2021 lines holds about one equal share of the state's people",
+   "status": "pass",
+   "sources": [
+    "census-pl"
+   ],
+   "values": {
+    "pop": 757951,
+    "ideal": 760350.4423076923,
+    "deviation": -0.003155705809034348
+   },
+   "detail": "757,951 people against an equal share of 760,350 (California's 39,538,223 divided by 52): -0.32%. Tolerance 1%; states may balance districts on adjusted counts, so a small gap is expected."
+  },
+  {
+   "id": "places-cover-cd119",
+   "title": "Cities and places add up to the whole 2021 lines",
+   "status": "pass",
+   "sources": [
+    "census-pl"
+   ],
+   "values": {},
+   "detail": "10 places and unincorporated remainder sum to 757,951; district 757,951; blocks without a population record: 0."
   },
   {
    "id": "acs-labels",
@@ -184,6 +159,113 @@
     "within_tolerance": 11
    },
    "detail": "Applied to the 2021 lines, the method is within tolerance on 11 of 11 measures (counts within 1%, shares within 1.5 points)."
+  },
+  {
+   "id": "laus-current",
+   "title": "Every published city has unemployment data through the same month, and gaps are explained",
+   "status": "pass",
+   "sources": [
+    "bls-laus"
+   ],
+   "values": {
+    "latest": "2026-09"
+   },
+   "detail": "9 cities run through 2026-09. County, state, or national series run to 2026-10; the page compares all areas in 2026-09. BLS does not publish monthly series for Florence-Graham (cities and places under its threshold or census-designated places it does not cover). Months with no estimate in any series: 2025-10. 2025-10: BLS states that October 2025 data collection for the Current Population Survey, the primary input to these estimates, did not occur because of the 2025 lapse in federal appropriations (https://www.bls.gov/lau/launews1.htm)."
+  },
+  {
+   "id": "pola-months-sum",
+   "title": "Port of Los Angeles months add up to its calendar-year totals",
+   "status": "pass",
+   "sources": [
+    "pola-teu"
+   ],
+   "values": {},
+   "detail": "10 years read (2017–2026); every year's monthly TEUs sum to the page's calendar-year total within two TEUs (rounding). 2020-11: the page shows \"889.,748.15\"; 889,748.15 is used (documented correction)."
+  },
+  {
+   "id": "polb-recorded",
+   "title": "Hand-recorded Port of Long Beach figures are reviewed on schedule",
+   "status": "pass",
+   "sources": [
+    "polb-teu"
+   ],
+   "values": {},
+   "detail": "Recorded 2026-11-26; review by 2026-12-31."
+  },
+  {
+   "id": "polb-months-sum",
+   "title": "Port of Long Beach months add up to its year-to-date total",
+   "status": "pass",
+   "sources": [
+    "polb-teu"
+   ],
+   "values": {
+    "sum": 8612970,
+    "ytd": 8612969
+   },
+   "detail": "10 months of 2026 sum to 8,612,970 TEUs; the table's year-to-date row is 8,612,969 (tolerance 2 TEUs for rounding)."
+  },
+  {
+   "id": "polb-tables-agree",
+   "title": "Two Port of Long Beach tables agree month by month",
+   "status": "pass",
+   "sources": [
+    "polb-teu"
+   ],
+   "values": {},
+   "detail": "10 months appear in both the calendar-year table and the 25-month table; all match."
+  },
+  {
+   "id": "projects-sourced",
+   "title": "Every project fact names an official source",
+   "status": "pass",
+   "sources": [
+    "caltrans-vtb-2026-03-11",
+    "caltrans-vtb-2026-09-25",
+    "caltrans-vtb-2026-10-22",
+    "caltrans-vtb-2026-11-03",
+    "lacounty-bos-motion-2026-11-17"
+   ],
+   "values": {
+    "projects": 1
+   },
+   "detail": "15 facts across 1 project(s), each tied to a listed page. Read on 2026-11-27; due for re-reading by 2027-02-28."
+  },
+  {
+   "id": "projects-news-apart",
+   "title": "News links are listed apart from facts",
+   "status": "pass",
+   "sources": [],
+   "values": {
+    "news_links": 5
+   },
+   "detail": "5 news link(s), each with its outlet, date, headline, and address. None is used as the source of a fact. Due for review by 2026-12-31."
+  },
+  {
+   "id": "cameras-inside",
+   "title": "Caltrans cameras placed inside the district are mostly in service",
+   "status": "pass",
+   "sources": [
+    "caltrans-cctv"
+   ],
+   "values": {
+    "inside": 60,
+    "in_service": 58
+   },
+   "detail": "60 of 591 District 7 cameras fall inside either plan; 58 are in service. Caltrans's file labels 2 of them with another county (I-405 : (340) Main St: Alameda; I-710 : (274) S/O Rte 105: Alameda), but their coordinates fall inside the district, so the labels appear to be errors in the file."
+  },
+  {
+   "id": "faa-layout",
+   "title": "FAA facility positions agree in decimal and in degrees, minutes, and seconds",
+   "status": "pass",
+   "sources": [
+    "faa-ntad-aviation"
+   ],
+   "values": {
+    "rows": 149,
+    "agree": 149
+   },
+   "detail": "149 of 149 Los Angeles County records agree; 8 facilities fall inside either plan (1 airports, 7 heliports). FAA record date: 2026/11/26."
   },
   {
    "id": "irs-labels",
@@ -305,88 +387,6 @@
     "linked": 0
    },
    "detail": "0 stations carry a link to their broadcaster's listening page, checked on 2026-11-26."
-  },
-  {
-   "id": "pola-months-sum",
-   "title": "Port of Los Angeles months add up to its calendar-year totals",
-   "status": "pass",
-   "sources": [
-    "pola-teu"
-   ],
-   "values": {},
-   "detail": "10 years read (2017–2026); every year's monthly TEUs sum to the page's calendar-year total within two TEUs (rounding). 2020-11: the page shows \"889.,748.15\"; 889,748.15 is used (documented correction)."
-  },
-  {
-   "id": "polb-recorded",
-   "title": "Hand-recorded Port of Long Beach figures are reviewed on schedule",
-   "status": "pass",
-   "sources": [
-    "polb-teu"
-   ],
-   "values": {},
-   "detail": "Recorded 2026-11-26; review by 2026-12-31."
-  },
-  {
-   "id": "polb-months-sum",
-   "title": "Port of Long Beach months add up to its year-to-date total",
-   "status": "pass",
-   "sources": [
-    "polb-teu"
-   ],
-   "values": {
-    "sum": 8612970,
-    "ytd": 8612969
-   },
-   "detail": "10 months of 2026 sum to 8,612,970 TEUs; the table's year-to-date row is 8,612,969 (tolerance 2 TEUs for rounding)."
-  },
-  {
-   "id": "polb-tables-agree",
-   "title": "Two Port of Long Beach tables agree month by month",
-   "status": "pass",
-   "sources": [
-    "polb-teu"
-   ],
-   "values": {},
-   "detail": "10 months appear in both the calendar-year table and the 25-month table; all match."
-  },
-  {
-   "id": "faa-layout",
-   "title": "FAA facility positions agree in decimal and in degrees, minutes, and seconds",
-   "status": "pass",
-   "sources": [
-    "faa-ntad-aviation"
-   ],
-   "values": {
-    "rows": 149,
-    "agree": 149
-   },
-   "detail": "149 of 149 Los Angeles County records agree; 8 facilities fall inside either plan (1 airports, 7 heliports). FAA record date: 2026/10/29."
-  },
-  {
-   "id": "projects-sourced",
-   "title": "Every project fact names an official source",
-   "status": "pass",
-   "sources": [
-    "caltrans-vtb-2026-03-11",
-    "caltrans-vtb-2026-09-25",
-    "caltrans-vtb-2026-10-22",
-    "caltrans-vtb-2026-11-03",
-    "lacounty-bos-motion-2026-11-17"
-   ],
-   "values": {
-    "projects": 1
-   },
-   "detail": "15 facts across 1 project(s), each tied to a listed page. Read on 2026-11-27; due for re-reading by 2027-02-28."
-  },
-  {
-   "id": "projects-news-apart",
-   "title": "News links are listed apart from facts",
-   "status": "pass",
-   "sources": [],
-   "values": {
-    "news_links": 5
-   },
-   "detail": "5 news link(s), each with its outlet, date, headline, and address. None is used as the source of a fact. Due for review by 2026-12-31."
   },
   {
    "id": "acs-share",

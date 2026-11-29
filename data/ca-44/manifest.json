@@ -2,7 +2,7 @@
  "sources": {
   "plans": {
    "status": "ok",
-   "updated": "2026-11-27T00:27:18+00:00",
+   "updated": "2026-11-29T06:34:57+00:00",
    "error": null,
    "sources": [
     "state-bef-cd120",
@@ -17,7 +17,7 @@
   },
   "legislators": {
    "status": "ok",
-   "updated": "2026-11-26T23:21:17+00:00",
+   "updated": "2026-11-29T06:35:16+00:00",
    "error": null,
    "sources": [
     "congress-legislators",
@@ -26,7 +26,7 @@
   },
   "acs": {
    "status": "ok",
-   "updated": "2026-11-26T23:21:26+00:00",
+   "updated": "2026-11-29T06:35:23+00:00",
    "error": null,
    "sources": [
     "acs1",
@@ -35,7 +35,7 @@
   },
   "acs_plan": {
    "status": "ok",
-   "updated": "2026-11-26T23:22:36+00:00",
+   "updated": "2026-11-29T06:36:27+00:00",
    "error": null,
    "sources": [
     "acs5-tracts"
@@ -43,7 +43,7 @@
   },
   "usaspending": {
    "status": "ok",
-   "updated": "2026-11-26T23:23:09+00:00",
+   "updated": "2026-11-29T06:37:02+00:00",
    "error": null,
    "sources": [
     "usaspending"
@@ -51,7 +51,7 @@
   },
   "irs": {
    "status": "ok",
-   "updated": "2026-11-26T23:23:11+00:00",
+   "updated": "2026-11-29T06:37:07+00:00",
    "error": null,
    "sources": [
     "irs-soi-cd"
@@ -59,7 +59,7 @@
   },
   "elections": {
    "status": "ok",
-   "updated": "2026-11-26T23:23:13+00:00",
+   "updated": "2026-11-29T06:37:09+00:00",
    "error": null,
    "sources": [
     "medsl-house",
@@ -68,7 +68,7 @@
   },
   "fec": {
    "status": "ok",
-   "updated": "2026-11-27T01:41:04+00:00",
+   "updated": "2026-11-29T06:37:12+00:00",
    "error": null,
    "sources": [
     "fec"
@@ -76,7 +76,7 @@
   },
   "votes": {
    "status": "ok",
-   "updated": "2026-11-26T23:23:17+00:00",
+   "updated": "2026-11-29T06:37:14+00:00",
    "error": null,
    "sources": [
     "clerk-votes"
@@ -84,7 +84,7 @@
   },
   "colleges": {
    "status": "ok",
-   "updated": "2026-11-26T23:25:44+00:00",
+   "updated": "2026-11-29T06:39:15+00:00",
    "error": null,
    "sources": [
     "nces-ipeds-hd"
@@ -92,7 +92,7 @@
   },
   "broadcast": {
    "status": "ok",
-   "updated": "2026-11-26T23:25:48+00:00",
+   "updated": "2026-11-29T06:39:17+00:00",
    "error": null,
    "sources": [
     "fcc-queries"
@@ -100,7 +100,7 @@
   },
   "laus": {
    "status": "ok",
-   "updated": "2026-11-27T00:54:08+00:00",
+   "updated": "2026-11-29T06:36:45+00:00",
    "error": null,
    "sources": [
     "bls-laus"
@@ -108,7 +108,7 @@
   },
   "ports": {
    "status": "ok",
-   "updated": "2026-11-26T23:35:13+00:00",
+   "updated": "2026-11-29T06:36:45+00:00",
    "error": null,
    "sources": [
     "usace-docks",
@@ -118,7 +118,7 @@
   },
   "projects": {
    "status": "ok",
-   "updated": "2026-11-27T07:31:30+00:00",
+   "updated": "2026-11-29T06:36:57+00:00",
    "error": null,
    "sources": [
     "lacounty-bos-motion-2026-11-17",
@@ -130,7 +130,7 @@
   },
   "cameras": {
    "status": "ok",
-   "updated": "2026-11-27T01:11:02+00:00",
+   "updated": "2026-11-29T06:36:57+00:00",
    "error": null,
    "sources": [
     "caltrans-cctv"
@@ -138,7 +138,7 @@
   },
   "airports": {
    "status": "ok",
-   "updated": "2026-11-27T01:09:31+00:00",
+   "updated": "2026-11-29T06:36:59+00:00",
    "error": null,
    "sources": [
     "faa-ntad-aviation"
@@ -147,7 +147,7 @@
  },
  "district": "ca-44",
  "name": "California's 44th Congressional District",
- "built_at": "2026-11-27T07:31:30+00:00",
- "requests": 0,
- "requests_from_cache": 0
+ "built_at": "2026-11-29T06:39:20+00:00",
+ "requests": 5349,
+ "requests_from_cache": 4792
 }

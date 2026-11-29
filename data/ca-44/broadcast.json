@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T23:25:51+00:00",
+ "generated_at": "2026-11-29T06:39:20+00:00",
  "sources": [
   {
    "id": "fcc-queries",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://transition.fcc.gov/fcc-bin/fmq?state=CA&serv=FM&status=L&list=4 (and amq, tvq)",
    "vintage": null,
-   "accessed": "2026-11-26",
+   "accessed": "2026-11-29",
    "notes": "Licensing records as of the retrieval date; the FCC updates them continuously. The output has no column names, so each row's layout is checked before use. Coordinates are transmitter sites.",
-   "apa": "Federal Communications Commission, Media Bureau. (2026). AM Query, FM Query, and TV Query: licensed broadcast stations [Data set]. Retrieved November 26, 2026, from https://www.fcc.gov/media/radio/am-query"
+   "apa": "Federal Communications Commission, Media Bureau. (2026). AM Query, FM Query, and TV Query: licensed broadcast stations [Data set]. Retrieved November 29, 2026, from https://www.fcc.gov/media/radio/am-query"
   }
  ],
  "district": "ca-44",
@@ -109,6 +109,6 @@
    "LPD": "Low-power television or translator"
   },
   "rule": "Listed: licensed stations whose transmitter stands inside the district outline. Translators and boosters are left out. Stations that are received in the district from transmitters outside it are not listed.",
-  "as_of": "2026-11-26"
+  "as_of": "2026-11-29"
  }
 }

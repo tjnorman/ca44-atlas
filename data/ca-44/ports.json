@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T23:35:24+00:00",
+ "generated_at": "2026-11-29T06:36:57+00:00",
  "sources": [
   {
    "id": "usace-docks",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/ArcGIS/rest/services/Docks/FeatureServer/0/query (Port of Los Angeles, CA; Port of Long Beach, CA)",
    "vintage": null,
-   "accessed": "2026-11-26",
+   "accessed": "2026-11-29",
    "notes": "Dock locations, operators, and purposes as recorded by the Corps' Navigation and Civil Works Decision Support Center.",
-   "apa": "U.S. Army Corps of Engineers; Bureau of Transportation Statistics. (2026). Navigation Facilities (Dock), National Transportation Atlas Database [Data set]. Retrieved November 26, 2026, from https://services7.arcgis.com/n1YM8pTrFmm7L4hs/ArcGIS/rest/services/Docks/FeatureServer/0"
+   "apa": "U.S. Army Corps of Engineers; Bureau of Transportation Statistics. (2026). Navigation Facilities (Dock), National Transportation Atlas Database [Data set]. Retrieved November 29, 2026, from https://services7.arcgis.com/n1YM8pTrFmm7L4hs/ArcGIS/rest/services/Docks/FeatureServer/0"
   },
   {
    "id": "pola-teu",
@@ -23,9 +23,9 @@
    "kind": "Data set",
    "query": "https://www.portoflosangeles.org/business/statistics/container-statistics/historical-teu-statistics-YYYY",
    "vintage": null,
-   "accessed": "2026-11-26",
+   "accessed": "2026-11-29",
    "notes": "TEUs (twenty-foot equivalent units) reported by the port; the latest month may be revised.",
-   "apa": "Port of Los Angeles. (2026). Container statistics by calendar year [Data set]. Retrieved November 26, 2026, from https://www.portoflosangeles.org/business/statistics/container-statistics"
+   "apa": "Port of Los Angeles. (2026). Container statistics by calendar year [Data set]. Retrieved November 29, 2026, from https://www.portoflosangeles.org/business/statistics/container-statistics"
   },
   {
    "id": "polb-teu",
@@ -36,9 +36,9 @@
    "kind": "Data set",
    "query": "https://thehelm.polb.com/stellar_custom_table/table102; https://thehelm.polb.com/stellar_custom_table/table100",
    "vintage": null,
-   "accessed": "2026-11-26",
+   "accessed": "2026-11-29",
    "notes": "The port describes its latest numbers as preliminary estimates. The port's statistics tables refuse automated readers, so these figures were recorded by hand from the tables on 2026-11-26 (next review by 2026-12-31).",
-   "apa": "Port of Long Beach. (2026). Port statistics: container trade in TEUs [Data set]. Retrieved November 26, 2026, from https://polb.com/business/port-statistics/"
+   "apa": "Port of Long Beach. (2026). Port statistics: container trade in TEUs [Data set]. Retrieved November 29, 2026, from https://polb.com/business/port-statistics/"
   }
  ],
  "district": "ca-44",
@@ -2989,6 +2989,6 @@
     "last_year": 8229917
    }
   },
-  "as_of": "2026-11-26"
+  "as_of": "2026-11-29"
  }
 }

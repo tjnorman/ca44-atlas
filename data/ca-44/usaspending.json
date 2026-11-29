@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26T23:23:11+00:00",
+ "generated_at": "2026-11-29T06:37:07+00:00",
  "sources": [
   {
    "id": "usaspending",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.usaspending.gov/api/v2/search/spending_over_time/ (place of performance CA-44, current district lines)",
    "vintage": null,
-   "accessed": "2026-11-26",
+   "accessed": "2026-11-29",
    "notes": "Obligations are commitments to spend, reported by agencies and revised over time. Awards are placed by where the work happens. Some payments to individuals are reported only at county or state level and are not included in district totals.",
-   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved November 26, 2026, from https://www.usaspending.gov/search"
+   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved November 29, 2026, from https://www.usaspending.gov/search"
   }
  ],
  "district": "ca-44",
@@ -244,12 +244,12 @@
   "counties_whole": {
    "037": {
     "name": "Los Angeles County",
-    "amount": 78093173602.63,
-    "per_capita": 7798.39,
+    "amount": 78093937247.47,
+    "per_capita": 7798.47,
     "population": 10014009
    }
   },
   "district_total_by_geography": 513021155.34,
-  "as_of": "2026-11-26"
+  "as_of": "2026-11-29"
  }
 }

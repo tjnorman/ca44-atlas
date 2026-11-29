@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T01:41:06+00:00",
+ "generated_at": "2026-11-29T06:37:14+00:00",
  "sources": [
   {
    "id": "fec",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.open.fec.gov/v1/candidates/totals/?election_year=...&office=H&state=CA&district=44",
    "vintage": null,
-   "accessed": "2026-11-27",
+   "accessed": "2026-11-29",
    "notes": "Totals cover each candidate's principal campaign committee for the two-year cycle, through its latest report.",
-   "apa": "Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved November 27, 2026, from https://www.fec.gov/data/elections/house/CA/44/2026/"
+   "apa": "Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved November 29, 2026, from https://www.fec.gov/data/elections/house/CA/44/2026/"
   }
  ],
  "district": "ca-44",
@@ -51,10 +51,10 @@
      "name": "BARRAGAN, NANETTE",
      "party": "DEMOCRATIC PARTY",
      "status": "Incumbent",
-     "receipts": 1021920.79,
-     "disbursements": 1419676.46,
-     "cash_on_hand": 1083798.24,
-     "coverage_end": "2026-10-14",
+     "receipts": 1070974.2,
+     "disbursements": 1513612.51,
+     "cash_on_hand": 1038915.6,
+     "coverage_end": "2026-11-23",
      "url": "https://www.fec.gov/data/candidate/H6CA44103/?cycle=2026"
     },
     {
@@ -62,14 +62,14 @@
      "name": "ANGEL, GENEVIEVE",
      "party": "REPUBLICAN PARTY",
      "status": "Challenger",
-     "receipts": 21826.25,
-     "disbursements": 10882.23,
-     "cash_on_hand": 10944.02,
-     "coverage_end": "2026-10-14",
+     "receipts": 22076.25,
+     "disbursements": 17263.6,
+     "cash_on_hand": 4812.65,
+     "coverage_end": "2026-11-23",
      "url": "https://www.fec.gov/data/candidate/H6CA44210/?cycle=2026"
     }
    ]
   },
-  "as_of": "2026-11-27"
+  "as_of": "2026-11-29"
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:39:20+00:00",
+ "generated_at": "2026-12-01T04:03:21+00:00",
  "summary": {
   "total": 37,
   "pass": 37,
@@ -436,7 +436,7 @@
    "id": "roll-calls",
    "title": "No House roll call is missing from the vote record",
    "status": "pass",
-   "detail": "5,092 roll calls read, 2017 to 2026; none missing.",
+   "detail": "5,094 roll calls read, 2017 to 2026; none missing.",
    "sources": [
     "clerk-votes"
    ],

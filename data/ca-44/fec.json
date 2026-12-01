@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:37:14+00:00",
+ "generated_at": "2026-12-01T04:00:38+00:00",
  "sources": [
   {
    "id": "fec",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.open.fec.gov/v1/candidates/totals/?election_year=...&office=H&state=CA&district=44",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Totals cover each candidate's principal campaign committee for the two-year cycle, through its latest report.",
-   "apa": "Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved November 29, 2026, from https://www.fec.gov/data/elections/house/CA/44/2026/"
+   "apa": "Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved December 1, 2026, from https://www.fec.gov/data/elections/house/CA/44/2026/"
   }
  ],
  "district": "ca-44",
@@ -70,6 +70,6 @@
     }
    ]
   },
-  "as_of": "2026-11-29"
+  "as_of": "2026-12-01"
  }
 }

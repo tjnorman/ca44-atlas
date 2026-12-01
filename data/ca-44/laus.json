@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:36:45+00:00",
+ "generated_at": "2026-12-01T03:59:50+00:00",
  "sources": [
   {
    "id": "bls-laus",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.bls.gov/publicAPI/v2/timeseries/data/ (series LAUCT064400000000003, LAUCT064400000000006, LAUCT064300000000003, ...)",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "The most recent month is preliminary and is revised the following month.",
-   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: cities, county, state, and national, not seasonally adjusted [Data set]. Retrieved November 29, 2026, from https://www.bls.gov/lau/"
+   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: cities, county, state, and national, not seasonally adjusted [Data set]. Retrieved December 1, 2026, from https://www.bls.gov/lau/"
   }
  ],
  "district": "ca-44",

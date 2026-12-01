@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:36:59+00:00",
+ "generated_at": "2026-12-01T04:00:05+00:00",
  "sources": [
   {
    "id": "caltrans-cctv",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://cwwp2.dot.ca.gov/data/d7/cctv/cctvStatusD07.json",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Camera locations, status, and image links for the state highway network.",
-   "apa": "California Department of Transportation (Caltrans). (2026). Commercial Wholesale Web Portal 2: CCTV status, District 7 [Data set]. Retrieved November 29, 2026, from https://cwwp2.dot.ca.gov/documentation/cctv/cctv.htm"
+   "apa": "California Department of Transportation (Caltrans). (2026). Commercial Wholesale Web Portal 2: CCTV status, District 7 [Data set]. Retrieved December 1, 2026, from https://cwwp2.dot.ca.gov/documentation/cctv/cctv.htm"
   }
  ],
  "district": "ca-44",
@@ -1104,6 +1104,6 @@
    "SR-91": 8
   },
   "note": "Caltrans highway cameras only. Images refresh every few minutes on Caltrans's servers; the atlas stores links, not pictures. Cameras that Caltrans installed on local detour streets for the bridge closure are not in this file unless Caltrans added them to it.",
-  "as_of": "2026-11-29"
+  "as_of": "2026-12-01"
  }
 }

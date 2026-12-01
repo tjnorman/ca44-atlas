@@ -392,7 +392,7 @@
   "live_proxy": null,
   "congress": 119
  },
- "built_at": "2026-11-29T06:39:20+00:00",
+ "built_at": "2026-12-01T04:03:21+00:00",
  "headline": [
   {
    "id": "population",
@@ -517,12 +517,12 @@
   "source": "fec-results"
  },
  "votes": {
-  "missed_pct": 3.206997084548105,
-  "house_missed_pct": 3.2490719104987913,
-  "with_party_majority_pct": 98.49397590361446,
-  "on_winning_side_pct": 39.1566265060241,
-  "votes_cast": 664,
-  "yes_no_votes_while_held": 686
+  "missed_pct": 3.197674418604651,
+  "house_missed_pct": 3.2661720060650277,
+  "with_party_majority_pct": 98.49849849849849,
+  "on_winning_side_pct": 39.33933933933934,
+  "votes_cast": 666,
+  "yes_no_votes_while_held": 688
  },
  "counties": [],
  "sources": [
@@ -535,9 +535,9 @@
    "kind": "Data set",
    "query": "https://cwwp2.dot.ca.gov/data/d7/cctv/cctvStatusD07.json",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Camera locations, status, and image links for the state highway network.",
-   "apa": "California Department of Transportation (Caltrans). (2026). Commercial Wholesale Web Portal 2: CCTV status, District 7 [Data set]. Retrieved November 29, 2026, from https://cwwp2.dot.ca.gov/documentation/cctv/cctv.htm"
+   "apa": "California Department of Transportation (Caltrans). (2026). Commercial Wholesale Web Portal 2: CCTV status, District 7 [Data set]. Retrieved December 1, 2026, from https://cwwp2.dot.ca.gov/documentation/cctv/cctv.htm"
   },
   {
    "id": "caltrans-vtb-2026-09-25",
@@ -548,9 +548,9 @@
    "kind": "Press release",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "California Department of Transportation (Caltrans), District 7. (2026, September 25). 16-month closure of Vincent Thomas Bridge now set for November 7 [Press release]. Retrieved November 29, 2026, from https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/d7-overnight-and-daytime-closures-of-vincent-thomas-bridge-5_7/vtb-full-closure-new-date"
+   "apa": "California Department of Transportation (Caltrans), District 7. (2026, September 25). 16-month closure of Vincent Thomas Bridge now set for November 7 [Press release]. Retrieved December 1, 2026, from https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/d7-overnight-and-daytime-closures-of-vincent-thomas-bridge-5_7/vtb-full-closure-new-date"
   },
   {
    "id": "caltrans-vtb-2026-10-22",
@@ -561,9 +561,9 @@
    "kind": "Press release",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "California Department of Transportation (Caltrans), District 7. (2026, October 22). 16-month closure of Vincent Thomas Bridge set for Nov. 7 [Press release]. Retrieved November 29, 2026, from https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/d7vtbmarch26openhouse/VTB-Full-Closure-Announcement-102226"
+   "apa": "California Department of Transportation (Caltrans), District 7. (2026, October 22). 16-month closure of Vincent Thomas Bridge set for Nov. 7 [Press release]. Retrieved December 1, 2026, from https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/d7vtbmarch26openhouse/VTB-Full-Closure-Announcement-102226"
   },
   {
    "id": "caltrans-vtb-2026-11-03",
@@ -574,9 +574,9 @@
    "kind": "Press release",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "California Department of Transportation (Caltrans), District 7. (2026, November 3). 16-month full closure of Vincent Thomas Bridge to begin this weekend [Press release]. Retrieved November 29, 2026, from https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/d7-daytime-lane-closure-vtb-pothole-repairs-2--12/vtb-full-closure-release-11-4-26"
+   "apa": "California Department of Transportation (Caltrans), District 7. (2026, November 3). 16-month full closure of Vincent Thomas Bridge to begin this weekend [Press release]. Retrieved December 1, 2026, from https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/d7-daytime-lane-closure-vtb-pothole-repairs-2--12/vtb-full-closure-release-11-4-26"
   },
   {
    "id": "caltrans-vtb-2026-03-11",
@@ -587,9 +587,9 @@
    "kind": "Press release",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "California Department of Transportation (Caltrans), District 7. (2026, March 11). Caltrans to begin Vincent Thomas Bridge deck replacement project on March 23 [Press release]. Retrieved November 29, 2026, from https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/caltrans-to-begin-vtb-deck-replacement-project"
+   "apa": "California Department of Transportation (Caltrans), District 7. (2026, March 11). Caltrans to begin Vincent Thomas Bridge deck replacement project on March 23 [Press release]. Retrieved December 1, 2026, from https://dot.ca.gov/caltrans-near-me/district-7/district-7-projects/caltrans-to-begin-vtb-deck-replacement-project"
   },
   {
    "id": "lacounty-bos-motion-2026-11-17",
@@ -600,9 +600,9 @@
    "kind": "Board motion",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "County of Los Angeles, Board of Supervisors. (2026, November 17). Responding to the Vincent Thomas Bridge Closure [Board motion]. Retrieved November 29, 2026, from https://file.lacounty.gov/SDSInter/bos/supdocs/223469.pdf"
+   "apa": "County of Los Angeles, Board of Supervisors. (2026, November 17). Responding to the Vincent Thomas Bridge Closure [Board motion]. Retrieved December 1, 2026, from https://file.lacounty.gov/SDSInter/bos/supdocs/223469.pdf"
   },
   {
    "id": "faa-ntad-aviation",
@@ -613,9 +613,9 @@
    "kind": "Data set",
    "query": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0/query (STATE_CODE=CA, COUNTY_NAME=LOS ANGELES)",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "FAA landing facility records, updated every 28 days.",
-   "apa": "Federal Aviation Administration; Bureau of Transportation Statistics. (2026). Aviation Facilities, National Transportation Atlas Database [Data set]. Retrieved November 29, 2026, from https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0"
+   "apa": "Federal Aviation Administration; Bureau of Transportation Statistics. (2026). Aviation Facilities, National Transportation Atlas Database [Data set]. Retrieved December 1, 2026, from https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0"
   },
   {
    "id": "fcc-queries",
@@ -626,9 +626,9 @@
    "kind": "Data set",
    "query": "https://transition.fcc.gov/fcc-bin/fmq?state=CA&serv=FM&status=L&list=4 (and amq, tvq)",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Licensing records as of the retrieval date; the FCC updates them continuously. The output has no column names, so each row's layout is checked before use. Coordinates are transmitter sites.",
-   "apa": "Federal Communications Commission, Media Bureau. (2026). AM Query, FM Query, and TV Query: licensed broadcast stations [Data set]. Retrieved November 29, 2026, from https://www.fcc.gov/media/radio/am-query"
+   "apa": "Federal Communications Commission, Media Bureau. (2026). AM Query, FM Query, and TV Query: licensed broadcast stations [Data set]. Retrieved December 1, 2026, from https://www.fcc.gov/media/radio/am-query"
   },
   {
    "id": "fec",
@@ -639,9 +639,9 @@
    "kind": "Data set",
    "query": "https://api.open.fec.gov/v1/candidates/totals/?election_year=...&office=H&state=CA&district=44",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Totals cover each candidate's principal campaign committee for the two-year cycle, through its latest report.",
-   "apa": "Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved November 29, 2026, from https://www.fec.gov/data/elections/house/CA/44/2026/"
+   "apa": "Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved December 1, 2026, from https://www.fec.gov/data/elections/house/CA/44/2026/"
   },
   {
    "id": "fec-results",
@@ -652,9 +652,9 @@
    "kind": "Data set",
    "query": "https://www.fec.gov/resources/cms-content/documents/federalelectionsYYYY.xlsx",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Official, certified results as reported by state election offices.",
-   "apa": "Federal Election Commission. (2023). Federal Elections: Election results for the U.S. Senate and the U.S. House of Representatives (2018, 2020, 2022) [Data set]. Retrieved November 29, 2026, from https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/"
+   "apa": "Federal Election Commission. (2023). Federal Elections: Election results for the U.S. Senate and the U.S. House of Representatives (2018, 2020, 2022) [Data set]. Retrieved December 1, 2026, from https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/"
   },
   {
    "id": "irs-soi-cd",
@@ -665,9 +665,9 @@
    "kind": "Data set",
    "query": "https://www.irs.gov/pub/irs-soi/23incd.csv",
    "vintage": "Tax year 2023",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Totals from individual income tax returns (Form 1040) filed during the following calendar year. The IRS assigns returns to districts by the ZIP code on the return. Amounts are published in thousands of dollars. This is not all federal tax: employer payroll taxes, corporate, excise, and estate taxes are not published by congressional district.",
-   "apa": "Internal Revenue Service, Statistics of Income Division. (2026). Individual income tax returns: Congressional district data, tax year 2023 [Data set]. Retrieved November 29, 2026, from https://www.irs.gov/statistics/soi-tax-stats-data-by-congressional-district-2023"
+   "apa": "Internal Revenue Service, Statistics of Income Division. (2026). Individual income tax returns: Congressional district data, tax year 2023 [Data set]. Retrieved December 1, 2026, from https://www.irs.gov/statistics/soi-tax-stats-data-by-congressional-district-2023"
   },
   {
    "id": "medsl-house",
@@ -678,9 +678,9 @@
    "kind": "Data set",
    "query": "https://raw.githubusercontent.com/MEDSL/constituency-returns/HEAD/1976-2018-house.csv",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Compiled from official state results. General elections only; special elections excluded.",
-   "apa": "MIT Election Data and Science Lab. (2019). U.S. House 1976-2018 (constituency returns) [Data set]. Retrieved November 29, 2026, from https://github.com/MEDSL/constituency-returns"
+   "apa": "MIT Election Data and Science Lab. (2019). U.S. House 1976-2018 (constituency returns) [Data set]. Retrieved December 1, 2026, from https://github.com/MEDSL/constituency-returns"
   },
   {
    "id": "nces-ipeds-hd",
@@ -691,9 +691,9 @@
    "kind": "Data set",
    "query": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
    "vintage": "HD2024",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "The directory of institutions that take part in federal student aid programs. An institution appears once, at its main address; branch campuses that do not report separately are not listed.",
-   "apa": "National Center for Education Statistics. (2025). Integrated Postsecondary Education Data System (IPEDS): Institutional Characteristics directory file, HD2024 [Data set]. Retrieved November 29, 2026, from https://nces.ed.gov/ipeds/use-the-data"
+   "apa": "National Center for Education Statistics. (2025). Integrated Postsecondary Education Data System (IPEDS): Institutional Characteristics directory file, HD2024 [Data set]. Retrieved December 1, 2026, from https://nces.ed.gov/ipeds/use-the-data"
   },
   {
    "id": "clerk-members",
@@ -704,9 +704,9 @@
    "kind": "Data set",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved November 29, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml"
+   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved December 1, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml"
   },
   {
    "id": "clerk-votes",
@@ -717,9 +717,9 @@
    "kind": "Data set",
    "query": "https://clerk.house.gov/evs/2017/rollNNN.xml",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Roll call votes, 115th to 119th Congresses (2017 to 2026) [Data set]. Retrieved November 29, 2026, from https://clerk.house.gov/Votes"
+   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Roll call votes, 115th to 119th Congresses (2017 to 2026) [Data set]. Retrieved December 1, 2026, from https://clerk.house.gov/Votes"
   },
   {
    "id": "polb-teu",
@@ -730,9 +730,9 @@
    "kind": "Data set",
    "query": "https://thehelm.polb.com/stellar_custom_table/table102; https://thehelm.polb.com/stellar_custom_table/table100",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "The port describes its latest numbers as preliminary estimates. The port's statistics tables refuse automated readers, so these figures were recorded by hand from the tables on 2026-11-26 (next review by 2026-12-31).",
-   "apa": "Port of Long Beach. (2026). Port statistics: container trade in TEUs [Data set]. Retrieved November 29, 2026, from https://polb.com/business/port-statistics/"
+   "apa": "Port of Long Beach. (2026). Port statistics: container trade in TEUs [Data set]. Retrieved December 1, 2026, from https://polb.com/business/port-statistics/"
   },
   {
    "id": "pola-teu",
@@ -743,9 +743,9 @@
    "kind": "Data set",
    "query": "https://www.portoflosangeles.org/business/statistics/container-statistics/historical-teu-statistics-YYYY",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "TEUs (twenty-foot equivalent units) reported by the port; the latest month may be revised.",
-   "apa": "Port of Los Angeles. (2026). Container statistics by calendar year [Data set]. Retrieved November 29, 2026, from https://www.portoflosangeles.org/business/statistics/container-statistics"
+   "apa": "Port of Los Angeles. (2026). Container statistics by calendar year [Data set]. Retrieved December 1, 2026, from https://www.portoflosangeles.org/business/statistics/container-statistics"
   },
   {
    "id": "state-bef-cd120",
@@ -756,9 +756,9 @@
    "kind": "Data set",
    "query": "https://statewidedatabase.org/pub/data/d25/AB604.zip (AB604.csv)",
    "vintage": "AB 604 as of Aug. 17, 2025",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "The state's block equivalency file for the plan, used only to confirm the Census file.",
-   "apa": "Statewide Database, University of California, Berkeley. (2025). AB 604 block equivalency file [Data set]. Retrieved November 29, 2026, from https://statewidedatabase.org/"
+   "apa": "Statewide Database, University of California, Berkeley. (2025). AB 604 block equivalency file [Data set]. Retrieved December 1, 2026, from https://statewidedatabase.org/"
   },
   {
    "id": "congress-legislators",
@@ -769,9 +769,9 @@
    "kind": "Data set",
    "query": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Public-domain data maintained by volunteers and cross-checked against the Clerk of the House.",
-   "apa": "The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved November 29, 2026, from https://github.com/unitedstates/congress-legislators"
+   "apa": "The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved December 1, 2026, from https://github.com/unitedstates/congress-legislators"
   },
   {
    "id": "usace-docks",
@@ -782,9 +782,9 @@
    "kind": "Data set",
    "query": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/ArcGIS/rest/services/Docks/FeatureServer/0/query (Port of Los Angeles, CA; Port of Long Beach, CA)",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Dock locations, operators, and purposes as recorded by the Corps' Navigation and Civil Works Decision Support Center.",
-   "apa": "U.S. Army Corps of Engineers; Bureau of Transportation Statistics. (2026). Navigation Facilities (Dock), National Transportation Atlas Database [Data set]. Retrieved November 29, 2026, from https://services7.arcgis.com/n1YM8pTrFmm7L4hs/ArcGIS/rest/services/Docks/FeatureServer/0"
+   "apa": "U.S. Army Corps of Engineers; Bureau of Transportation Statistics. (2026). Navigation Facilities (Dock), National Transportation Atlas Database [Data set]. Retrieved December 1, 2026, from https://services7.arcgis.com/n1YM8pTrFmm7L4hs/ArcGIS/rest/services/Docks/FeatureServer/0"
   },
   {
    "id": "bls-laus",
@@ -795,9 +795,9 @@
    "kind": "Data set",
    "query": "https://api.bls.gov/publicAPI/v2/timeseries/data/ (series LAUCT064400000000003, LAUCT064400000000006, LAUCT064300000000003, ...)",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "The most recent month is preliminary and is revised the following month.",
-   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: cities, county, state, and national, not seasonally adjusted [Data set]. Retrieved November 29, 2026, from https://www.bls.gov/lau/"
+   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: cities, county, state, and national, not seasonally adjusted [Data set]. Retrieved December 1, 2026, from https://www.bls.gov/lau/"
   },
   {
    "id": "census-bef-119",
@@ -808,9 +808,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/programs-surveys/decennial/rdo/mapping-files/2025/119-congressional-district-befs/cd119.zip (NationalCD119.txt)",
    "vintage": "119th Congress",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Whole 2020 census blocks assigned to each district of the plan, as submitted by the state.",
-   "apa": "U.S. Census Bureau. (2024). 119th Congressional District block equivalency files [Data set]. Retrieved November 29, 2026, from https://www.census.gov/geographies/mapping-files/2025/dec/rdo/119-congressional-district-bef.html"
+   "apa": "U.S. Census Bureau. (2024). 119th Congressional District block equivalency files [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/mapping-files/2025/dec/rdo/119-congressional-district-bef.html"
   },
   {
    "id": "census-bef-120",
@@ -821,9 +821,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/programs-surveys/decennial/rdo/mapping-files/2027/120-congressional-district-befs/cd120.zip (CD120_06.txt)",
    "vintage": "120th Congress",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Whole 2020 census blocks assigned to each district of the plan, as submitted by the state.",
-   "apa": "U.S. Census Bureau. (2026). 120th Congressional District block equivalency files [Data set]. Retrieved November 29, 2026, from https://www.census.gov/geographies/mapping-files/2027/dec/rdo/120-congressional-district-bef.html"
+   "apa": "U.S. Census Bureau. (2026). 120th Congressional District block equivalency files [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/mapping-files/2027/dec/rdo/120-congressional-district-bef.html"
   },
   {
    "id": "census-pl",
@@ -834,9 +834,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/California/ca2020.pl.zip",
    "vintage": "2020 Census",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Block, place, county, and state population counts as of April 1, 2020.",
-   "apa": "U.S. Census Bureau. (2021). 2020 Census Redistricting Data (Public Law 94-171) Summary File [Data set]. Retrieved November 29, 2026, from https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/California/ca2020.pl.zip"
+   "apa": "U.S. Census Bureau. (2021). 2020 Census Redistricting Data (Public Law 94-171) Summary File [Data set]. Retrieved December 1, 2026, from https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/California/ca2020.pl.zip"
   },
   {
    "id": "census-cd119",
@@ -847,9 +847,9 @@
    "kind": "Data set",
    "query": "https://api.census.gov/data/2020/dec/cd119?get=P1_001N",
    "vintage": "2020 Census",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Population as tabulated by the Census Bureau for the plan.",
-   "apa": "U.S. Census Bureau. (2023). 2020 Census, 119th Congressional District Summary File [Data set]. Retrieved November 29, 2026, from https://api.census.gov/data/2020/dec/cd119"
+   "apa": "U.S. Census Bureau. (2023). 2020 Census, 119th Congressional District Summary File [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2020/dec/cd119"
   },
   {
    "id": "acs1",
@@ -860,9 +860,9 @@
    "kind": "Data set",
    "query": "https://api.census.gov/data/2025/acs/acs1?get=...&for=congressional district:44&in=state:06",
    "vintage": "ACS 2025 1-year",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "District, California, and United States figures; margins of error at 90% confidence.",
-   "apa": "U.S. Census Bureau. (2026). American Community Survey 1-year estimates, 2025: Detailed tables [Data set]. Retrieved November 29, 2026, from https://api.census.gov/data/2025/acs/acs1"
+   "apa": "U.S. Census Bureau. (2026). American Community Survey 1-year estimates, 2025: Detailed tables [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2025/acs/acs1"
   },
   {
    "id": "acs5",
@@ -873,9 +873,9 @@
    "kind": "Data set",
    "query": "https://api.census.gov/data/2024/acs/acs5?get=...&for=county:*&in=state:06",
    "vintage": "ACS 2020-2024 5-year",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "County figures (5-year estimates are the most reliable for small counties).",
-   "apa": "U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables [Data set]. Retrieved November 29, 2026, from https://api.census.gov/data/2024/acs/acs5"
+   "apa": "U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2024/acs/acs5"
   },
   {
    "id": "acs5-tracts",
@@ -886,9 +886,9 @@
    "kind": "Data set",
    "query": "https://api.census.gov/data/2024/acs/acs5?get=...&for=tract:*&in=state:06 county:037",
    "vintage": "ACS 2020-2024 5-year",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Tract figures combined by the atlas using 2020 block populations; the result is an estimate by the atlas, not a Census Bureau tabulation.",
-   "apa": "U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables, census tracts [Data set]. Retrieved November 29, 2026, from https://api.census.gov/data/2024/acs/acs5"
+   "apa": "U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables, census tracts [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2024/acs/acs5"
   },
   {
    "id": "census-cb",
@@ -899,9 +899,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_06_place_500k.zip",
    "vintage": "2025",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "City and county outlines for the map.",
-   "apa": "U.S. Census Bureau. (2025). Cartographic Boundary Files, 2025: places and counties (1:500,000) [Data set]. Retrieved November 29, 2026, from https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_06_place_500k.zip"
+   "apa": "U.S. Census Bureau. (2025). Cartographic Boundary Files, 2025: places and counties (1:500,000) [Data set]. Retrieved December 1, 2026, from https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_06_place_500k.zip"
   },
   {
    "id": "census-gaz",
@@ -912,9 +912,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_119CDs_national.zip",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Land and water area by district.",
-   "apa": "U.S. Census Bureau. (2025). Gazetteer Files: 119th Congressional Districts [Data set]. Retrieved November 29, 2026, from https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_119CDs_national.zip"
+   "apa": "U.S. Census Bureau. (2025). Gazetteer Files: 119th Congressional Districts [Data set]. Retrieved December 1, 2026, from https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_Gaz_119CDs_national.zip"
   },
   {
    "id": "census-tiger-blocks",
@@ -925,9 +925,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/geo/tiger/TIGER2020PL/LAYER/TABBLOCK/2020/tl_2020_06037_tabblock20.zip",
    "vintage": "2020",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Block outlines with land and water area; district outlines are these blocks dissolved.",
-   "apa": "U.S. Census Bureau. (2020). TIGER/Line Shapefiles, 2020 census tabulation blocks (P.L. 94-171 release) [Data set]. Retrieved November 29, 2026, from https://www2.census.gov/geo/tiger/TIGER2020PL/LAYER/TABBLOCK/2020/tl_2020_06037_tabblock20.zip"
+   "apa": "U.S. Census Bureau. (2020). TIGER/Line Shapefiles, 2020 census tabulation blocks (P.L. 94-171 release) [Data set]. Retrieved December 1, 2026, from https://www2.census.gov/geo/tiger/TIGER2020PL/LAYER/TABBLOCK/2020/tl_2020_06037_tabblock20.zip"
   },
   {
    "id": "usaspending",
@@ -938,9 +938,9 @@
    "kind": "Data set",
    "query": "https://api.usaspending.gov/api/v2/search/spending_over_time/ (place of performance CA-44, current district lines)",
    "vintage": null,
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Obligations are commitments to spend, reported by agencies and revised over time. Awards are placed by where the work happens. Some payments to individuals are reported only at county or state level and are not included in district totals.",
-   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved November 29, 2026, from https://www.usaspending.gov/search"
+   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved December 1, 2026, from https://www.usaspending.gov/search"
   }
  ],
  "integrity": {
@@ -949,22 +949,22 @@
   "ok": true
  },
  "freshness": {
-  "plans": "2026-11-29T06:34:57+00:00",
-  "legislators": "2026-11-29T06:35:16+00:00",
-  "acs": "2026-11-29T06:35:23+00:00",
-  "acs_plan": "2026-11-29T06:36:27+00:00",
-  "usaspending": "2026-11-29T06:37:02+00:00",
-  "irs": "2026-11-29T06:37:07+00:00",
-  "elections": "2026-11-29T06:37:09+00:00",
-  "fec": "2026-11-29T06:37:12+00:00",
-  "votes": "2026-11-29T06:37:14+00:00",
-  "colleges": "2026-11-29T06:39:15+00:00",
-  "broadcast": "2026-11-29T06:39:17+00:00",
-  "laus": "2026-11-29T06:36:45+00:00",
-  "ports": "2026-11-29T06:36:45+00:00",
-  "projects": "2026-11-29T06:36:57+00:00",
-  "cameras": "2026-11-29T06:36:57+00:00",
-  "airports": "2026-11-29T06:36:59+00:00"
+  "plans": "2026-12-01T03:57:44+00:00",
+  "legislators": "2026-12-01T03:58:12+00:00",
+  "acs": "2026-12-01T03:58:21+00:00",
+  "acs_plan": "2026-12-01T03:59:28+00:00",
+  "usaspending": "2026-12-01T04:00:09+00:00",
+  "irs": "2026-12-01T04:00:30+00:00",
+  "elections": "2026-12-01T04:00:34+00:00",
+  "fec": "2026-12-01T04:00:37+00:00",
+  "votes": "2026-12-01T04:00:38+00:00",
+  "colleges": "2026-12-01T04:03:14+00:00",
+  "broadcast": "2026-12-01T04:03:18+00:00",
+  "laus": "2026-12-01T03:59:49+00:00",
+  "ports": "2026-12-01T03:59:50+00:00",
+  "projects": "2026-12-01T04:00:01+00:00",
+  "cameras": "2026-12-01T04:00:01+00:00",
+  "airports": "2026-12-01T04:00:05+00:00"
  },
  "status": {
   "plans": "ok",

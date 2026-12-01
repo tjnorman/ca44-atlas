@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:36:45+00:00",
+ "generated_at": "2026-12-01T03:59:49+00:00",
  "sources": [
   {
    "id": "acs5-tracts",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.census.gov/data/2024/acs/acs5?get=...&for=tract:*&in=state:06 county:037",
    "vintage": "ACS 2020-2024 5-year",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Tract figures combined by the atlas using 2020 block populations; the result is an estimate by the atlas, not a Census Bureau tabulation.",
-   "apa": "U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables, census tracts [Data set]. Retrieved November 29, 2026, from https://api.census.gov/data/2024/acs/acs5"
+   "apa": "U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables, census tracts [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2024/acs/acs5"
   }
  ],
  "district": "ca-44",

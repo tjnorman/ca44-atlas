@@ -2,7 +2,7 @@
  "sources": {
   "plans": {
    "status": "ok",
-   "updated": "2026-12-01T03:57:44+00:00",
+   "updated": "2026-12-08T03:02:30+00:00",
    "error": null,
    "sources": [
     "state-bef-cd120",
@@ -17,7 +17,7 @@
   },
   "legislators": {
    "status": "ok",
-   "updated": "2026-12-01T03:58:12+00:00",
+   "updated": "2026-12-08T03:02:54+00:00",
    "error": null,
    "sources": [
     "congress-legislators",
@@ -26,7 +26,7 @@
   },
   "acs": {
    "status": "ok",
-   "updated": "2026-12-01T03:58:21+00:00",
+   "updated": "2026-12-08T03:03:03+00:00",
    "error": null,
    "sources": [
     "acs1",
@@ -35,7 +35,7 @@
   },
   "acs_plan": {
    "status": "ok",
-   "updated": "2026-12-01T03:59:28+00:00",
+   "updated": "2026-12-08T03:04:13+00:00",
    "error": null,
    "sources": [
     "acs5-tracts"
@@ -43,7 +43,7 @@
   },
   "usaspending": {
    "status": "ok",
-   "updated": "2026-12-01T04:00:09+00:00",
+   "updated": "2026-12-08T03:04:45+00:00",
    "error": null,
    "sources": [
     "usaspending"
@@ -51,7 +51,7 @@
   },
   "irs": {
    "status": "ok",
-   "updated": "2026-12-01T04:00:30+00:00",
+   "updated": "2026-12-08T03:05:24+00:00",
    "error": null,
    "sources": [
     "irs-soi-cd"
@@ -59,7 +59,7 @@
   },
   "elections": {
    "status": "ok",
-   "updated": "2026-12-01T04:00:34+00:00",
+   "updated": "2026-12-08T03:05:29+00:00",
    "error": null,
    "sources": [
     "medsl-house",
@@ -68,7 +68,7 @@
   },
   "fec": {
    "status": "ok",
-   "updated": "2026-12-01T04:00:37+00:00",
+   "updated": "2026-12-08T03:05:31+00:00",
    "error": null,
    "sources": [
     "fec"
@@ -76,7 +76,7 @@
   },
   "votes": {
    "status": "ok",
-   "updated": "2026-12-01T04:00:38+00:00",
+   "updated": "2026-12-08T03:05:33+00:00",
    "error": null,
    "sources": [
     "clerk-votes"
@@ -84,41 +84,43 @@
   },
   "colleges": {
    "status": "ok",
-   "updated": "2026-12-01T04:03:14+00:00",
+   "updated": "2026-12-08T03:07:50+00:00",
    "error": null,
    "sources": [
     "nces-ipeds-hd"
    ]
   },
   "broadcast": {
-   "status": "ok",
+   "status": "stale",
    "updated": "2026-12-01T04:03:18+00:00",
-   "error": null,
+   "error": "FetchError: Gave up on https://transition.fcc.gov/fcc-bin/amq?state=CA&status=L&list=4: HTTP 503 for https://transition.fcc.gov/fcc-bin/amq?state=CA&status=L&list=4",
    "sources": [
     "fcc-queries"
-   ]
+   ],
+   "attempted": "2026-12-08T03:07:52+00:00"
   },
   "laus": {
    "status": "ok",
-   "updated": "2026-12-01T03:59:49+00:00",
+   "updated": "2026-12-08T03:04:35+00:00",
    "error": null,
    "sources": [
     "bls-laus"
    ]
   },
   "ports": {
-   "status": "ok",
+   "status": "stale",
    "updated": "2026-12-01T03:59:50+00:00",
-   "error": null,
+   "error": "FetchError: HTTP 403 for https://www.portoflosangeles.org/business/statistics/container-statistics/historical-teu-statistics-2026: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
    "sources": [
     "usace-docks",
     "pola-teu",
     "polb-teu"
-   ]
+   ],
+   "attempted": "2026-12-08T03:04:35+00:00"
   },
   "projects": {
    "status": "ok",
-   "updated": "2026-12-01T04:00:01+00:00",
+   "updated": "2026-12-08T03:04:37+00:00",
    "error": null,
    "sources": [
     "lacounty-bos-motion-2026-11-17",
@@ -130,7 +132,7 @@
   },
   "cameras": {
    "status": "ok",
-   "updated": "2026-12-01T04:00:01+00:00",
+   "updated": "2026-12-08T03:04:37+00:00",
    "error": null,
    "sources": [
     "caltrans-cctv"
@@ -138,7 +140,7 @@
   },
   "airports": {
    "status": "ok",
-   "updated": "2026-12-01T04:00:05+00:00",
+   "updated": "2026-12-08T03:04:42+00:00",
    "error": null,
    "sources": [
     "faa-ntad-aviation"
@@ -147,7 +149,7 @@
  },
  "district": "ca-44",
  "name": "California's 44th Congressional District",
- "built_at": "2026-12-01T04:03:21+00:00",
- "requests": 5351,
+ "built_at": "2026-12-08T03:08:36+00:00",
+ "requests": 5347,
  "requests_from_cache": 4792
 }

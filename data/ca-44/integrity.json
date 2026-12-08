@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T04:03:21+00:00",
+ "generated_at": "2026-12-08T03:08:36+00:00",
  "summary": {
-  "total": 37,
-  "pass": 37,
+  "total": 31,
+  "pass": 31,
   "ok": true
  },
  "checks": [
@@ -168,52 +168,9 @@
     "bls-laus"
    ],
    "values": {
-    "latest": "2026-09"
+    "latest": "2026-10"
    },
-   "detail": "9 cities run through 2026-09. County, state, or national series run to 2026-10; the page compares all areas in 2026-09. BLS does not publish monthly series for Florence-Graham (cities and places under its threshold or census-designated places it does not cover). Months with no estimate in any series: 2025-10. 2025-10: BLS states that October 2025 data collection for the Current Population Survey, the primary input to these estimates, did not occur because of the 2025 lapse in federal appropriations (https://www.bls.gov/lau/launews1.htm)."
-  },
-  {
-   "id": "pola-months-sum",
-   "title": "Port of Los Angeles months add up to its calendar-year totals",
-   "status": "pass",
-   "sources": [
-    "pola-teu"
-   ],
-   "values": {},
-   "detail": "10 years read (2017–2026); every year's monthly TEUs sum to the page's calendar-year total within two TEUs (rounding). 2020-11: the page shows \"889.,748.15\"; 889,748.15 is used (documented correction)."
-  },
-  {
-   "id": "polb-recorded",
-   "title": "Hand-recorded Port of Long Beach figures are reviewed on schedule",
-   "status": "pass",
-   "sources": [
-    "polb-teu"
-   ],
-   "values": {},
-   "detail": "Recorded 2026-11-26; review by 2026-12-31."
-  },
-  {
-   "id": "polb-months-sum",
-   "title": "Port of Long Beach months add up to its year-to-date total",
-   "status": "pass",
-   "sources": [
-    "polb-teu"
-   ],
-   "values": {
-    "sum": 8612970,
-    "ytd": 8612969
-   },
-   "detail": "10 months of 2026 sum to 8,612,970 TEUs; the table's year-to-date row is 8,612,969 (tolerance 2 TEUs for rounding)."
-  },
-  {
-   "id": "polb-tables-agree",
-   "title": "Two Port of Long Beach tables agree month by month",
-   "status": "pass",
-   "sources": [
-    "polb-teu"
-   ],
-   "values": {},
-   "detail": "10 months appear in both the calendar-year table and the 25-month table; all match."
+   "detail": "9 cities run through 2026-10. County, state, or national series run to 2026-11; the page compares all areas in 2026-10. BLS does not publish monthly series for Florence-Graham (cities and places under its threshold or census-designated places it does not cover). Months with no estimate in any series: 2025-10. 2025-10: BLS states that October 2025 data collection for the Current Population Survey, the primary input to these estimates, did not occur because of the 2025 lapse in federal appropriations (https://www.bls.gov/lau/launews1.htm)."
   },
   {
    "id": "projects-sourced",
@@ -249,10 +206,10 @@
     "caltrans-cctv"
    ],
    "values": {
-    "inside": 60,
+    "inside": 63,
     "in_service": 58
    },
-   "detail": "60 of 591 District 7 cameras fall inside either plan; 58 are in service. Caltrans's file labels 2 of them with another county (I-405 : (340) Main St: Alameda; I-710 : (274) S/O Rte 105: Alameda), but their coordinates fall inside the district, so the labels appear to be errors in the file."
+   "detail": "63 of 597 District 7 cameras fall inside either plan; 58 are in service. Caltrans's file labels 3 of them with another county (I-110 : (964) Sepulveda Blvd: Alameda; I-405 : (340) Main St: Alameda; I-710 : (274) S/O Rte 105: Alameda), but their coordinates fall inside the district, so the labels appear to be errors in the file."
   },
   {
    "id": "faa-layout",
@@ -364,31 +321,6 @@
    "detail": "For the cd119 lines, IPEDS district codes agree with the outline for all 8 institutions listed; 2 are inside the new lines only and carry a neighboring district's code, as expected."
   },
   {
-   "id": "fcc-layout",
-   "title": "FCC station records have the expected layout",
-   "status": "pass",
-   "sources": [
-    "fcc-queries"
-   ],
-   "values": {
-    "rows": 2255,
-    "readable": 2253
-   },
-   "detail": "2,253 of 2,255 rows had hemisphere letters and plausible coordinates in the expected positions."
-  },
-  {
-   "id": "station-links",
-   "title": "Listening links point at stations in the FCC records",
-   "status": "pass",
-   "sources": [
-    "fcc-queries"
-   ],
-   "values": {
-    "linked": 0
-   },
-   "detail": "0 stations carry a link to their broadcaster's listening page, checked on 2026-11-26."
-  },
-  {
    "id": "acs-share",
    "title": "The district holds about one 52th of California's people, as its 52 equal districts should",
    "status": "pass",
@@ -426,7 +358,7 @@
    "id": "usaspending-total",
    "title": "Two USAspending endpoints report the same district total for the last full fiscal year",
    "status": "pass",
-   "detail": "FY2026: spending over time $513,021,155; spending by geography $513,021,155 (tolerance 1%).",
+   "detail": "FY2026: spending over time $40,570,756; spending by geography $40,570,756 (tolerance 1%).",
    "sources": [
     "usaspending"
    ],
@@ -436,7 +368,7 @@
    "id": "roll-calls",
    "title": "No House roll call is missing from the vote record",
    "status": "pass",
-   "detail": "5,094 roll calls read, 2017 to 2026; none missing.",
+   "detail": "5,104 roll calls read, 2017 to 2026; none missing.",
    "sources": [
     "clerk-votes"
    ],

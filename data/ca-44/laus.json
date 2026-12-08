@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:59:50+00:00",
+ "generated_at": "2026-12-08T03:04:35+00:00",
  "sources": [
   {
    "id": "bls-laus",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.bls.gov/publicAPI/v2/timeseries/data/ (series LAUCT064400000000003, LAUCT064400000000006, LAUCT064300000000003, ...)",
    "vintage": null,
-   "accessed": "2026-12-01",
+   "accessed": "2026-12-08",
    "notes": "The most recent month is preliminary and is revised the following month.",
-   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: cities, county, state, and national, not seasonally adjusted [Data set]. Retrieved December 1, 2026, from https://www.bls.gov/lau/"
+   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: cities, county, state, and national, not seasonally adjusted [Data set]. Retrieved December 8, 2026, from https://www.bls.gov/lau/"
   }
  ],
  "district": "ca-44",
@@ -742,8 +742,13 @@
     {
      "date": "2026-09",
      "rate": 4.5,
+     "labor_force": 2063538.0
+    },
+    {
+     "date": "2026-10",
+     "rate": 4.6,
      "preliminary": true,
-     "labor_force": 2063560.0
+     "labor_force": 2068214.0
     }
    ],
    "43000": [
@@ -1325,8 +1330,13 @@
     {
      "date": "2026-09",
      "rate": 4.4,
+     "labor_force": 241744.0
+    },
+    {
+     "date": "2026-10",
+     "rate": 4.5,
      "preliminary": true,
-     "labor_force": 241754.0
+     "labor_force": 242194.0
     }
    ],
    "11530": [
@@ -1908,8 +1918,13 @@
     {
      "date": "2026-09",
      "rate": 4.6,
+     "labor_force": 45739.0
+    },
+    {
+     "date": "2026-10",
+     "rate": 4.7,
      "preliminary": true,
-     "labor_force": 45724.0
+     "labor_force": 45816.0
     }
    ],
    "73080": [
@@ -2491,8 +2506,13 @@
     {
      "date": "2026-09",
      "rate": 4.3,
+     "labor_force": 45581.0
+    },
+    {
+     "date": "2026-10",
+     "rate": 4.4,
      "preliminary": true,
-     "labor_force": 45577.0
+     "labor_force": 45681.0
     }
    ],
    "44574": [
@@ -3074,8 +3094,13 @@
     {
      "date": "2026-09",
      "rate": 4.8,
+     "labor_force": 28687.0
+    },
+    {
+     "date": "2026-10",
+     "rate": 5.0,
      "preliminary": true,
-     "labor_force": 28684.0
+     "labor_force": 28767.0
     }
    ],
    "36056": [
@@ -3657,8 +3682,13 @@
     {
      "date": "2026-09",
      "rate": 4.2,
-     "preliminary": true,
      "labor_force": 25010.0
+    },
+    {
+     "date": "2026-10",
+     "rate": 4.4,
+     "preliminary": true,
+     "labor_force": 25076.0
     }
    ],
    "55618": [
@@ -4239,9 +4269,14 @@
     },
     {
      "date": "2026-09",
-     "rate": 4.5,
+     "rate": 4.4,
+     "labor_force": 25646.0
+    },
+    {
+     "date": "2026-10",
+     "rate": 4.7,
      "preliminary": true,
-     "labor_force": 25664.0
+     "labor_force": 25755.0
     }
    ],
    "39892": [
@@ -4822,9 +4857,14 @@
     },
     {
      "date": "2026-09",
-     "rate": 4.3,
+     "rate": 4.2,
+     "labor_force": 42256.0
+    },
+    {
+     "date": "2026-10",
+     "rate": 4.4,
      "preliminary": true,
-     "labor_force": 42266.0
+     "labor_force": 42353.0
     }
    ],
    "04982": [
@@ -5406,8 +5446,13 @@
     {
      "date": "2026-09",
      "rate": 4.5,
+     "labor_force": 38571.0
+    },
+    {
+     "date": "2026-10",
+     "rate": 4.6,
      "preliminary": true,
-     "labor_force": 38576.0
+     "labor_force": 38659.0
     }
    ],
    "county:037": [
@@ -6820,10 +6865,14 @@
     {
      "date": "2026-10",
      "rate": 3.9
+    },
+    {
+     "date": "2026-11",
+     "rate": 3.8
     }
    ]
   },
-  "latest_month": "2026-09",
+  "latest_month": "2026-10",
   "gap_months": [
    "2025-10"
   ],

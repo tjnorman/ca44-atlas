@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:05:24+00:00",
+ "generated_at": "2026-12-15T10:55:50+00:00",
  "sources": [
   {
    "id": "usaspending",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.usaspending.gov/api/v2/search/spending_over_time/ (place of performance CA-44, current district lines)",
    "vintage": null,
-   "accessed": "2026-12-08",
+   "accessed": "2026-12-15",
    "notes": "Obligations are commitments to spend, reported by agencies and revised over time. Awards are placed by where the work happens. Some payments to individuals are reported only at county or state level and are not included in district totals.",
-   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved December 8, 2026, from https://www.usaspending.gov/search"
+   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved December 15, 2026, from https://www.usaspending.gov/search"
   }
  ],
  "district": "ca-44",
@@ -48,8 +48,8 @@
   "years": [
    {
     "fy": 2018,
-    "total": 57081151.800000004,
-    "contracts": 52002250.02,
+    "total": 57082099.050000004,
+    "contracts": 52003197.27,
     "grants": 3250504.23,
     "direct": 1837881.44,
     "loans": -58164.61,
@@ -68,8 +68,8 @@
    },
    {
     "fy": 2020,
-    "total": 10316460.9,
-    "contracts": 5707296.4,
+    "total": 13569413.9,
+    "contracts": 8960249.4,
     "grants": 2804625.68,
     "direct": 904798.99,
     "loans": 889044.23,
@@ -78,8 +78,8 @@
    },
    {
     "fy": 2021,
-    "total": 30562418.22,
-    "contracts": 17277261.37,
+    "total": 30771900.0,
+    "contracts": 17486743.15,
     "grants": 6197963.55,
     "direct": 5924072.97,
     "loans": 1163120.33,
@@ -88,9 +88,9 @@
    },
    {
     "fy": 2022,
-    "total": 25903413.959999997,
-    "contracts": 10174178.62,
-    "grants": 2206722.28,
+    "total": 27643769.7,
+    "contracts": 12413741.36,
+    "grants": 1707515.28,
     "direct": 13766153.93,
     "loans": -243631.67,
     "idv": 0,
@@ -98,8 +98,8 @@
    },
    {
     "fy": 2023,
-    "total": 21200354.67,
-    "contracts": 11671899.4,
+    "total": 25408660.71,
+    "contracts": 15880205.44,
     "grants": 8683282.59,
     "direct": 1004447.58,
     "loans": -159274.9,
@@ -108,8 +108,8 @@
    },
    {
     "fy": 2024,
-    "total": 66809295.6,
-    "contracts": 23716358.17,
+    "total": 68497100.35000001,
+    "contracts": 25404162.92,
     "grants": 32715573.03,
     "direct": 10826067.0,
     "loans": -448702.6,
@@ -118,9 +118,9 @@
    },
    {
     "fy": 2025,
-    "total": 51335299.79,
-    "contracts": 14461348.58,
-    "grants": 18094050.67,
+    "total": 51154524.91,
+    "contracts": 18085338.7,
+    "grants": 14289285.67,
     "direct": 19023145.09,
     "loans": -243244.55,
     "idv": 0,
@@ -128,9 +128,9 @@
    },
    {
     "fy": 2026,
-    "total": 40570756.11,
-    "contracts": 24452259.6,
-    "grants": 11630944.69,
+    "total": 43693918.99,
+    "contracts": 26722431.48,
+    "grants": 12483935.69,
     "direct": 6142371.07,
     "loans": -1654819.25,
     "idv": 0,
@@ -141,17 +141,22 @@
    {
     "name": "Department of Defense",
     "code": "DOD",
-    "amount": 21897070.95
+    "amount": 22737320.77
    },
    {
     "name": "Department of Health and Human Services",
     "code": "HHS",
-    "amount": 12389175.19
+    "amount": 13466498.19
    },
    {
     "name": "Department of the Interior",
     "code": "DOI",
     "amount": 3889883.85
+   },
+   {
+    "name": "Department of Homeland Security",
+    "code": "DHS",
+    "amount": 1130289.06
    },
    {
     "name": "Department of Education",
@@ -182,11 +187,6 @@
     "name": "National Science Foundation",
     "code": "NSF",
     "amount": 117574.0
-   },
-   {
-    "name": "Department of Transportation",
-    "code": "DOT",
-    "amount": 53000.0
    }
   ],
   "top_programs": [
@@ -211,6 +211,11 @@
     "amount": 2193808.0
    },
    {
+    "name": "Cardiovascular Diseases Research",
+    "code": "93.837",
+    "amount": 1546006.0
+   },
+   {
     "name": "Coastal Wetlands Planning, Protection and Restoration ",
     "code": "15.614",
     "amount": 1000000.0
@@ -226,11 +231,6 @@
     "amount": 794876.44
    },
    {
-    "name": "Cardiovascular Diseases Research",
-    "code": "93.837",
-    "amount": 693015.0
-   },
-   {
     "name": "Brownfields Job Training Cooperative Agreements",
     "code": "66.815",
     "amount": 500000.0
@@ -244,12 +244,12 @@
   "counties_whole": {
    "037": {
     "name": "Los Angeles County",
-    "amount": 80498604301.61,
-    "per_capita": 8038.6,
+    "amount": 80517485054.67,
+    "per_capita": 8040.48,
     "population": 10014009
    }
   },
-  "district_total_by_geography": 40570756.11,
-  "as_of": "2026-12-08"
+  "district_total_by_geography": 43693918.99,
+  "as_of": "2026-12-15"
  }
 }

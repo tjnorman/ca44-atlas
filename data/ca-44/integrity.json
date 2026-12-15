@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T03:08:36+00:00",
+ "generated_at": "2026-12-15T10:58:29+00:00",
  "summary": {
-  "total": 31,
-  "pass": 31,
+  "total": 33,
+  "pass": 33,
   "ok": true
  },
  "checks": [
@@ -321,6 +321,31 @@
    "detail": "For the cd119 lines, IPEDS district codes agree with the outline for all 8 institutions listed; 2 are inside the new lines only and carry a neighboring district's code, as expected."
   },
   {
+   "id": "fcc-layout",
+   "title": "FCC station records have the expected layout",
+   "status": "pass",
+   "sources": [
+    "fcc-queries"
+   ],
+   "values": {
+    "rows": 2269,
+    "readable": 2267
+   },
+   "detail": "2,267 of 2,269 rows had hemisphere letters and plausible coordinates in the expected positions."
+  },
+  {
+   "id": "station-links",
+   "title": "Listening links point at stations in the FCC records",
+   "status": "pass",
+   "sources": [
+    "fcc-queries"
+   ],
+   "values": {
+    "linked": 0
+   },
+   "detail": "0 stations carry a link to their broadcaster's listening page, checked on 2026-11-26."
+  },
+  {
    "id": "acs-share",
    "title": "The district holds about one 52th of California's people, as its 52 equal districts should",
    "status": "pass",
@@ -358,7 +383,7 @@
    "id": "usaspending-total",
    "title": "Two USAspending endpoints report the same district total for the last full fiscal year",
    "status": "pass",
-   "detail": "FY2026: spending over time $40,570,756; spending by geography $40,570,756 (tolerance 1%).",
+   "detail": "FY2026: spending over time $43,693,919; spending by geography $43,693,919 (tolerance 1%).",
    "sources": [
     "usaspending"
    ],
@@ -368,7 +393,7 @@
    "id": "roll-calls",
    "title": "No House roll call is missing from the vote record",
    "status": "pass",
-   "detail": "5,104 roll calls read, 2017 to 2026; none missing.",
+   "detail": "5,122 roll calls read, 2017 to 2026; none missing.",
    "sources": [
     "clerk-votes"
    ],
